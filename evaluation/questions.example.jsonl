@@ -1,0 +1,4 @@
+{"question":"What is the central contribution of the paper?","document_ids":["replace-with-document-id"],"expected_pages":[1],"expected_modalities":["text"]}
+{"question":"What conclusion is supported by the main architecture figure?","document_ids":["replace-with-document-id"],"expected_pages":[2],"expected_modalities":["figure"]}
+{"question":"Which method performs best in the primary result table?","document_ids":["replace-with-document-id"],"expected_pages":[5],"expected_modalities":["table"]}
+{"question":"What does the principal objective equation optimize?","document_ids":["replace-with-document-id"],"expected_pages":[3],"expected_modalities":["formula"]}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文 RAG 对比评审"
+  short_description: "解析论文并结合 PaperLightRAG 检索相关工作、量化创新效果与推荐星级"
+  default_prompt: "使用 $review-paper-with-rag 解析这篇论文，检索相关工作并给出有证据的改进分析、效果对比和推荐星级。"
